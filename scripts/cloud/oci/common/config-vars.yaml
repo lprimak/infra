@@ -19,6 +19,7 @@ mail_forwarder_relay_domains:
   - "jillprimak.com"
   - "anyaprimak.com"
   - "debuggerai.com"
+  - "natureplaycd.com"
 mail_forwarder_transport_destination: "10.0.1.210:25"
 mail_forwarder_message_size_limit: 64M
 
