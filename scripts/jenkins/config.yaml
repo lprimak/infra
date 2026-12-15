@@ -196,6 +196,16 @@ unclassified:
           logRotator:
             daysToKeepStr: "10"
             numToKeepStr: "10"
+  thinBackup:
+    backupBuildResults: false
+    backupNextBuildNumber: true
+    backupPath: "^${HOME}/var/jenkins-backups"
+    backupUserContents: true
+    cleanupDiff: true
+    diffBackupSchedule: "H/30 * * * *"
+    fullBackupSchedule: "H 12 * * 1-7"
+    nrMaxStoredFull: 20
+    waitForIdle: false
 tool:
   pipelineMaven:
     daoClass: "org.jenkinsci.plugins.pipeline.maven.db.PipelineMavenPluginPostgreSqlDao"
